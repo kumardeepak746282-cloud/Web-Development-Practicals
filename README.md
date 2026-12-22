@@ -96,5 +96,4 @@ Deepak Kumar
 B.Tech CSE Student
 Rungta International Skills University
 
-GitHub: https://github.com/kumardeepak746282-cloud
-LinkedIn: https://www.linkedin.com/in/deepak-kumar-b85b43444/
+https://web-development-practicals-coral.vercel.app/
